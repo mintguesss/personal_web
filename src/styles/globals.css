@@ -111,3 +111,42 @@ html { transition: background 0.3s, color 0.3s; }
   .page-header { padding: 2rem 1.5rem 1.5rem !important; }
   .page-body { padding: 2rem 1.5rem !important; }
 }
+/* ============================================================
+   作品詳細頁：標題旁的截圖輪播（ShotCarousel）
+   ============================================================ */
+.build-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, min(540px, 50%)); gap: 3rem; align-items: stretch; }
+.build-hero-l { display: flex; flex-direction: column; }
+.build-hero-l .foot { margin-top: auto; padding-bottom: calc(0.7rem + 1.2em + 2px); }
+.build-hero.solo { grid-template-columns: 1fr; }
+.build-hero-l h1 { margin-top: -0.15em; }
+@media (max-width: 767px) {
+  .build-hero { grid-template-columns: 1fr; gap: 1.6rem; }
+  .build-hero-l .foot { padding-bottom: 0; }
+}
+.shots-frame { position: relative; aspect-ratio: 16 / 10; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--bg-2); box-shadow: var(--shadow); cursor: zoom-in; touch-action: pan-y; user-select: none; outline-offset: 3px; }
+.shots-slide { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transition: opacity 0.6s ease; }
+.shots-slide.wide { object-fit: cover; object-position: top; }
+.shots-slide.on { opacity: 1; }
+.shots-arw { position: absolute; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--border); background: var(--surface); color: var(--text-2); font-size: 15px; line-height: 1; cursor: pointer; opacity: 0; transition: opacity 0.2s; }
+.shots-frame:hover .shots-arw, .shots-arw:focus-visible { opacity: 0.92; }
+.shots-arw.p { left: 8px; }
+.shots-arw.n { right: 8px; }
+.shots-bar { display: flex; align-items: center; gap: 0.9rem; margin-top: 0.7rem; font-family: var(--font-mono); font-size: 0.72rem; color: var(--muted); }
+.shots-no { color: var(--text-3); flex: 0 0 auto; }
+.shots-cap { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--text-2); }
+.shots-segs { display: flex; gap: 4px; flex: 0 0 auto; }
+.shots-seg { position: relative; width: 18px; height: 3px; border: 0; padding: 0; border-radius: 2px; background: var(--border-2); cursor: pointer; overflow: hidden; }
+.shots-seg::before { content: ""; position: absolute; inset: -6px 0; }
+.shots-seg i { position: absolute; inset: 0; width: 0; background: var(--accent); }
+.shots-seg.done i { width: 100%; }
+.shots-seg.on i { animation: shots-fill var(--dur) linear forwards; }
+.shots.paused .shots-seg.on i { animation-play-state: paused; }
+@keyframes shots-fill { to { width: 100%; } }
+.shots-lb { position: fixed; inset: 0; z-index: 1000; background: rgba(8, 9, 12, 0.9); display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 0.8rem; padding: 3rem 1rem 1.5rem; }
+.shots-lb img { max-width: min(1400px, 100%); max-height: calc(100vh - 7rem); object-fit: contain; border-radius: 8px; }
+.shots-lb p { color: #ddd; font-size: 0.85rem; font-family: var(--font-mono); }
+.shots-lb button { position: absolute; border: 0; background: rgba(255, 255, 255, 0.1); color: #fff; width: 42px; height: 42px; border-radius: 50%; font-size: 20px; cursor: pointer; }
+.shots-lb .x { top: 14px; right: 14px; }
+.shots-lb .p { left: 14px; top: 50%; }
+.shots-lb .n { right: 14px; top: 50%; }
+@media (prefers-reduced-motion: reduce) { .shots-slide { transition: none; } .shots-seg.on i { animation: none; } }

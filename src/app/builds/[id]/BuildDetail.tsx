@@ -3,6 +3,7 @@ import { useState, useRef, useEffect } from 'react'
 import Link from 'next/link'
 import { siteData } from '@/data/portfolio'
 import { buildsDetail } from '@/data/buildsDetail'
+import ShotCarousel, { type Shot } from '@/components/ShotCarousel'
 
 type Build = typeof siteData.builds[number]
 
@@ -204,6 +205,9 @@ export default function BuildDetail({ build, mobile }: { build: Build; mobile: b
 
   const links = d.links as { github?: string; demo?: string; download?: string }
   const roadmap = (d as { roadmap?: string }).roadmap
+  // The card image first, then the screenshots (each with a caption).
+  const extra = ((d as { screenshots?: readonly Shot[] }).screenshots ?? []).filter(s => s.src !== build.image)
+  const shots: Shot[] = [...(build.image ? [{ src: build.image, caption: build.subtitle }] : []), ...extra]
   const problem = d.problem as readonly string[]
   const decision = d.decisions[tab] as { tab: string; title: string; body: readonly string[]; tradeoff?: string; demo?: string }
 
@@ -226,27 +230,34 @@ export default function BuildDetail({ build, mobile }: { build: Build; mobile: b
             <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.75rem', padding: '0.25em 0.9em', borderRadius: '99px', background: 'var(--accent-light)', color: 'var(--accent)', border: '1px solid rgba(59,91,219,0.2)' }}>{build.group}</span>
           </div>
         </R>
-        <R delay={100}>
-          <h1 style={{ fontFamily: 'var(--font-display)', fontSize: mobile ? '1.9rem' : 'clamp(2rem,3.8vw,2.8rem)', fontWeight: 700, lineHeight: 1.2, color: 'var(--text)', marginBottom: '0.9rem' }}>
-            {build.title}
-          </h1>
-        </R>
-        <R delay={150}>
-          <p style={{ fontSize: '0.97rem', color: 'var(--text-2)', lineHeight: 1.9, maxWidth: '760px', marginBottom: '1.4rem' }}>{d.oneLiner}</p>
-        </R>
-        <R delay={190}>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.25rem 1.5rem', marginBottom: '1.4rem' }}>
-            {d.metadata.map(m => (
-              <span key={m.label} style={{ fontFamily: 'var(--font-mono)', fontSize: '0.8rem', color: 'var(--muted)' }}>
-                <span style={{ color: 'var(--text-3)' }}>{m.label}：</span>{m.value}
-              </span>
-            ))}
+        <div className={`build-hero${shots.length ? '' : ' solo'}`}>
+          <div className="build-hero-l">
+            <R delay={100}>
+              <h1 style={{ fontFamily: 'var(--font-display)', fontSize: mobile ? '1.9rem' : 'clamp(2rem,3.8vw,2.8rem)', fontWeight: 700, lineHeight: 1.2, color: 'var(--text)', marginBottom: '0.9rem' }}>
+                {build.title}
+              </h1>
+            </R>
+            <R delay={150}>
+              <p style={{ fontSize: '0.97rem', color: 'var(--text-2)', lineHeight: 1.9, maxWidth: '760px', marginBottom: '1.4rem' }}>{d.oneLiner}</p>
+            </R>
+            <div className="foot">
+              <R delay={190}>
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.25rem 1.5rem', marginBottom: '1.4rem' }}>
+                  {d.metadata.map(m => (
+                    <span key={m.label} style={{ fontFamily: 'var(--font-mono)', fontSize: '0.8rem', color: 'var(--muted)' }}>
+                      <span style={{ color: 'var(--text-3)' }}>{m.label}：</span>{m.value}
+                    </span>
+                  ))}
+                </div>
+              </R>
+              <R delay={220}>
+                <CtaButtons links={links} />
+                {roadmap && <p style={{ fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--muted)', marginTop: '0.85rem' }}>{roadmap}</p>}
+              </R>
+            </div>
           </div>
-        </R>
-        <R delay={220}>
-          <CtaButtons links={links} />
-          {roadmap && <p style={{ fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--muted)', marginTop: '0.85rem' }}>{roadmap}</p>}
-        </R>
+          {shots.length > 0 && <R delay={120}><ShotCarousel shots={shots} title={build.title} /></R>}
+        </div>
       </div>
 
       <div style={{ borderTop: '1px solid var(--border)' }} />

@@ -8,6 +8,14 @@ export const buildsDetail = {
       { label: "平台", value: "Windows、macOS、Linux、樹莓派、Android (Termux)、Docker" },
     ],
     links: { github: "https://github.com/mintguesss/NightMarket", demo: "" },
+    screenshots: [
+      { src: "/personal_web/builds/nightmarket/ai.png", caption: "AI 選股與驗證" },
+      { src: "/personal_web/builds/nightmarket/multi.png", caption: "多圖同框" },
+      { src: "/personal_web/builds/nightmarket/backtest.png", caption: "策略回測" },
+      { src: "/personal_web/builds/nightmarket/heatmap.png", caption: "市場熱力圖" },
+      { src: "/personal_web/builds/nightmarket/mobile.jpg", caption: "手機版" },
+      { src: "/personal_web/builds/nightmarket/mobile-multi.jpg", caption: "手機多圖" },
+    ],
     highlights: [
       { title: "零相依執行", desc: "不需 pip install、不需 API key，直接用 python server.py 啟動", detail: "後端只使用標準函式庫，前端是純 HTML 與 JavaScript。README 列出的執行環境包含 Windows、Linux、樹莓派與 Android (Termux)。", color: "#2E6E93" },
       { title: "台股即時資料", desc: "TWSE MIS 報價與五檔委託，約五秒更新", detail: "台股報價來自 TWSE MIS，盤中分鐘 K 來自 Yahoo Taiwan。MIS 無法連線時會退回 Yahoo Finance 的延遲報價，介面會明確標示。", color: "#7048e8" },
@@ -121,6 +129,11 @@ export const buildsDetail = {
       github: "https://github.com/mintguesss/nobook",
       demo: "",
     },
+    screenshots: [
+      { src: "/personal_web/builds/nobook/home.png", caption: "首頁：上傳錄音檔或現場錄音" },
+      { src: "/personal_web/builds/nobook/notes.png", caption: "課後筆記（精簡版）" },
+      { src: "/personal_web/builds/nobook/transcript.png", caption: "逐字稿" },
+    ],
     highlights: [
       { title: "約 1 秒出字", desc: "說完一句，逐字稿中位數 0.88 秒出現（P95 1.66 秒）", detail: "三小時連續運轉實測：1701 段、RTF 平均 0.236、端到端延遲中位數 0.88 秒，記憶體穩態下幾乎不成長。", color: "#2E6E93" },
       { title: "8GB 塞下兩種模型", desc: "Breeze-ASR-25 + Qwen3 4B / 8B 輪流共用顯卡", detail: "課中用 Qwen3-4B 做段落摘要、課後切到 8B 重新整理；切換約 4.6 秒，ASR 卸載可釋放 1.5GB。", color: "#7048e8" },
@@ -196,6 +209,10 @@ export const buildsDetail = {
       github: "https://github.com/mintguesss/ClaudeQuota",
       demo: "https://github.com/mintguesss/ClaudeQuota/releases/latest",
     },
+    screenshots: [
+      { src: "/personal_web/builds/claude-quota/tray-styles.png", caption: "系統匣圖示樣式" },
+      { src: "/personal_web/builds/claude-quota/pet.png", caption: "桌面寵物" },
+    ],
     highlights: [
       { title: "只用官方數字", desc: "讀官方用量端點，失敗改讀桌面版本機快取", detail: "約每 2 分鐘向官方用量端點取一次；取不到時改讀 Claude 桌面版的本機快取；兩者都沒有就明確顯示讀不到，不自己估算。", color: "#2E6E93" },
       { title: "三種顯示方式", desc: "系統匣圖示、置頂卡片、工作列迷你橫條", detail: "圖示有 6 種樣式、顏色隨用量變紅；卡片顯示兩種額度與重置時間；也能縮成橫條貼在工作列上，各自記住位置。", color: "#7048e8" },
@@ -260,6 +277,10 @@ export const buildsDetail = {
       github: "https://github.com/mintguesss/Clean-Contributors",
       demo: "",
     },
+    screenshots: [
+      { src: "/personal_web/builds/clean-contributors/before.png", caption: "清理前：Contributors 裡有 Claude" },
+      { src: "/personal_web/builds/clean-contributors/after.png", caption: "清理後：只剩自己" },
+    ],
     highlights: [
       { title: "三個 Skill 分工", desc: "診斷 → 清理歷史 → 刷新快取", detail: "check-contributors 唯讀診斷；strip-coauthors 改寫歷史移除 Co-authored-by；refresh-contributors-cache 強制 GitHub 重算名單。", color: "#2E6E93" },
       { title: "失敗自動回復", desc: "任何一步出錯就把分支與設定還原", detail: "刷新流程會暫時切換預設分支並改名，任何一步失敗都會回復原狀，commit、tag、開著的 PR 都不受影響。", color: "#7048e8" },
@@ -454,6 +475,11 @@ export const buildsDetail = {
       github: "https://github.com/mintguesss/PromptMiser",
       demo: "https://prompt-miser.vercel.app",
     },
+    screenshots: [
+      { src: "/personal_web/builds/prompt-miser/analysis.png", caption: "即時分析：各模型成本對比" },
+      { src: "/personal_web/builds/prompt-miser/auto.png", caption: "自動送出（瀏覽器擴充功能）" },
+      { src: "/personal_web/builds/prompt-miser/mobile.png", caption: "手機版" },
+    ],
     highlights: [
       { title: "即時成本試算", desc: "貼上 prompt 後即時顯示 token 數與各模型的預估費用，輸入變動時同步更新。", detail: "token 計算完全在瀏覽器端以 js-tiktoken 執行，不呼叫任何付費 API，因此能即時反應，也不會因為反覆試算而產生費用。", color: "#2E6E93" },
       { title: "模型比價", desc: "一次比較多家供應商、數十個模型的價格，可切換每次 / 每 token，並對照訂閱方案。", detail: "同一段 prompt 在各家的單價差異一併列出，也可對照 Claude Pro、ChatGPT Plus 等訂閱方案的費用，判斷走訂閱或 API 較划算。", color: "#e67700" },
