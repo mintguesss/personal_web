@@ -1,7 +1,8 @@
 name: Deploy to GitHub Pages
 
-# Builds the static export and deploys it straight to Pages in one job
-# (no gh-pages branch, so no second "pages build and deployment" run).
+# Builds the static export and deploys it straight to Pages (no gh-pages branch, so no second
+# "pages build and deployment" run). Build and deploy are separate jobs: deploy-pages looks the artifact up by
+# run, and right after an upload in the same job that lookup can still come back empty.
 on:
   push:
     branches: [master]
@@ -17,11 +18,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -43,5 +41,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: ./out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@v4
