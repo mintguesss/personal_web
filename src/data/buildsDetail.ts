@@ -210,8 +210,11 @@ export const buildsDetail = {
       demo: "https://github.com/mintguesss/ClaudeQuota/releases/latest",
     },
     screenshots: [
-      { src: "/personal_web/builds/claude-quota/tray-styles.png", caption: "系統匣圖示樣式" },
-      { src: "/personal_web/builds/claude-quota/pet.png", caption: "桌面寵物" },
+      { src: "/personal_web/builds/claude-quota/working.png", caption: "工作中：點一下青蛙，泡泡會說是哪個對話在跑" },
+      { src: "/personal_web/builds/claude-quota/waiting.png", caption: "在等你允許：頭上跳出驚嘆號" },
+      { src: "/personal_web/builds/claude-quota/done.png", caption: "做完了：開心冒星星" },
+      { src: "/personal_web/builds/claude-quota/error.png", caption: "出錯了：頭上一朵烏雲" },
+      { src: "/personal_web/builds/claude-quota/sleep.png", caption: "沒事的時候就睡覺" },
     ],
     highlights: [
       { title: "只用官方數字", desc: "讀官方用量端點，失敗改讀桌面版本機快取", detail: "約每 2 分鐘向官方用量端點取一次；取不到時改讀 Claude 桌面版的本機快取；兩者都沒有就明確顯示讀不到，不自己估算。", color: "#2E6E93" },
