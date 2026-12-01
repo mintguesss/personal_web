@@ -1,5 +1,65 @@
 export const buildsDetail = {
 
+  'nightmarket': {
+    oneLiner: "一條指令就能在本機啟動的股票終端機，後端以 Python 標準函式庫實作資料抓取、模擬交易與策略監控，前端是原生 HTML 與 JavaScript。台股用 TWSE MIS 取得約五秒更新的報價與五檔委託，美股支援盤前與盤後價格，並以 Lightweight Charts 繪製圖表。",
+    metadata: [
+      { label: "角色", value: "獨立開發" },
+      { label: "技術主軸", value: "零相依 Python 後端 · 策略引擎與回測 · 原生 JS 前端" },
+      { label: "平台", value: "Windows、macOS、Linux、樹莓派、Android (Termux)、Docker" },
+    ],
+    links: { github: "https://github.com/mintguesss/NightMarket", demo: "" },
+    highlights: [
+      { title: "零相依執行", desc: "不需 pip install、不需 API key，直接用 python server.py 啟動", detail: "後端只使用標準函式庫，前端是純 HTML 與 JavaScript。README 列出的執行環境包含 Windows、Linux、樹莓派與 Android (Termux)。", color: "#2E6E93" },
+      { title: "台股即時資料", desc: "TWSE MIS 報價與五檔委託，約五秒更新", detail: "台股報價來自 TWSE MIS，盤中分鐘 K 來自 Yahoo Taiwan。MIS 無法連線時會退回 Yahoo Finance 的延遲報價，介面會明確標示。", color: "#7048e8" },
+      { title: "策略條件與回測", desc: "以指標條件組出策略，並用歷史資料回測", detail: "條件建構器支援交叉、大於小於等運算，回測含手續費與稅金，並以次日開盤成交避免前視偏差。策略格式是純 JSON，可以分享。", color: "#3F8869" },
+      { title: "策略引擎可單獨使用", desc: "指標、條件與回測邏輯都放在 strategy.py", detail: "strategy.py 只依賴標準函式庫，不需要啟動網頁伺服器就能單獨呼叫指標與回測流程。", color: "#e67700" },
+    ],
+    problem: [
+      "想在出手前先驗證交易想法，但市面上的看盤工具多半要登入、要付費或要安裝大量套件。這個專案的目標是讓一台普通電腦就能跑完整的看盤、回測與模擬交易流程。",
+      "台股與美股的資料來源、交易時段與規則各不相同，所以同一個介面要同時處理台股整股與零股、美股盤前盤後，以及選擇權。這些細節是專案大部分程式碼的來源。",
+    ],
+    features: [
+      { title: "多週期圖表與指標", summary: "分時到年線，內建多種主圖與副圖指標", detail: "提供 1D、5D 分時與 1 分鐘到 4 小時、日週月季年等週期。可疊加 MA、EMA、布林通道等主圖覆蓋指標，並可加入 MACD、KD、RSI 等副圖，參數可以自行調整。" },
+      { title: "畫線工具", summary: "趨勢線、費波那契、平行通道等，依股票儲存", detail: "支援趨勢線、射線、水平與垂直線、平行通道、矩形、費波那契與量測工具。線條可拖曳並會吸附，儲存時以股票代號區分。" },
+      { title: "推播與自動模擬下單", summary: "盤中每分鐘檢查策略，可推送至 Telegram、Discord 或 ntfy", detail: "策略在盤中每分鐘檢查一次，即使頁面已關閉也會運作。觸發時可推送到 Telegram、Discord 或 ntfy，也可以選擇自動在模擬帳戶下單。" },
+      { title: "選股與熱力圖", summary: "基本面與技術條件篩選，並以板塊分組檢視市值", detail: "選股器可用價格、漲跌、成交量、市值、本益比、殖利率等條件篩選，結果可一鍵轉為策略。熱力圖依板塊分組顯示台股與美股的市值前列股票。" },
+      { title: "模擬交易", summary: "台股零股與稅費，美股盤前盤後限價單", detail: "台股模擬交易會計算手續費與證交稅並支援零股，美股支援盤前盤後的限價單。限價單由背景程序撮合，選擇權也可以模擬下單。" },
+    ],
+    decisions: [
+      {
+        tab: "零相依",
+        title: "只用標準函式庫",
+        body: ["後端與策略引擎都只使用 Python 標準函式庫，前端不使用建置工具。README 把這點列為專案的第一項特色，目的是讓程式能在樹莓派、手機與一般筆電上直接執行。"],
+        tradeoff: "自己實作 HTTP、資料解析與指標計算，開發成本比使用套件高，但部署步驟與相依版本問題都減少。",
+      },
+      {
+        tab: "次日開盤成交",
+        title: "回測以次日開盤價成交",
+        body: ["回測的進出場以訊號日的隔天開盤價計算，而不是用當天收盤價。這樣可以避免模型用到訊號產生當下還不存在的價格資訊。"],
+        tradeoff: "回測結果會比用收盤價成交保守，但更接近實際下單的情況。",
+      },
+      {
+        tab: "資料不落地",
+        title: "只在本機抓取，不保存或轉散",
+        body: ["資料由使用者的電腦直接向各資料來源抓取，程式不儲存也不再散布。README 也建議不要把它當成公開服務對外提供，並控制請求頻率。"],
+        tradeoff: "每次都要重新抓取，部分資料會受到來源端的頻率限制，例如 TWSE MIS 會暫時封鎖請求過快的 IP。",
+      },
+    ],
+    architecture: [
+      "瀏覽器（web/：index.html、app.js、pages.js 等）",
+      "  ↓ HTTP / 本機 8765 埠",
+      "server.py（資料抓取、模擬帳戶、策略監控、推播）",
+      "  ├─ 台股：TWSE MIS 報價與五檔 · Yahoo Taiwan 分時 K 線",
+      "  ├─ 美股：Yahoo Finance（含盤前盤後）· 選用 Alpaca 夜盤",
+      "  ├─ 期貨與選擇權：TAIFEX MIS",
+      "  ├─ strategy.py：指標、條件引擎、回測（僅標準函式庫）",
+      "  │    └─ 策略監控呼叫引擎判斷進出場訊號",
+      "  └─ 推播：Telegram · Discord · ntfy",
+      "部署：python server.py · start.bat · Dockerfile · deploy/（Android、systemd）",
+    ],
+    techStack: ["Python", "JavaScript", "HTML", "CSS", "TradingView Lightweight Charts", "Docker"],
+  },
+
   'minglu-kneopi': {
     oneLiner: "明路的開發板版本：原本由筆電負責辨識，改由 Kneron KNEO Pi（KL730，2GB 記憶體）負責。手機只當眼睛和喇叭，三個模型全在板上離線執行，影像和聲音不送到第三方雲端。",
     metadata: [

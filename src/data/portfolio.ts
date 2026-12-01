@@ -159,6 +159,16 @@ export const siteData = {
 
   builds: [
     {
+      id: "nightmarket",
+      title: "NightMarket",
+      subtitle: "台股與美股的終端機式看盤與策略工具",
+      group: "Applied ML",
+      period: "2026",
+      tags: ["Python", "JavaScript", "台股", "美股", "回測", "技術分析"],
+      description: "在本機執行的台股與美股看盤終端機，包含即時報價、技術指標、策略回測、推播提醒與模擬下單。整個專案只用 Python 標準函式庫與原生前端，不需要安裝任何套件。",
+      image: "/personal_web/builds/nightmarket.png",
+    },
+    {
       id: "minglu-kneopi",
       title: "MingLu on KNEO Pi",
       subtitle: "視障者的繁中隨身視覺助理",
