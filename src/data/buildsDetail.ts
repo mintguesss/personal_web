@@ -414,8 +414,7 @@ export const buildsDetail = {
     },
     screenshots: [
       { src: "/personal_web/builds/folio-manager/dashboard.png", caption: "首頁：股票、記帳、出國、分帳、行程" },
-      { src: "/personal_web/builds/folio-manager/stocks.png", caption: "股票記帳：持股損益與走勢（金額已模糊）" },
-      { src: "/personal_web/builds/folio-manager/spending.png", caption: "出國花費統計：花在哪、每天花多少（金額已模糊）" },
+      { src: "/personal_web/builds/folio-manager/stocks.png", caption: "股票記帳：持股損益與走勢（示範數字）" },
       { src: "/personal_web/builds/folio-manager/mobile.png", caption: "手機版" },
     ],
     highlights: [
