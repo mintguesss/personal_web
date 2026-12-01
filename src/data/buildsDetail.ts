@@ -412,6 +412,12 @@ export const buildsDetail = {
       github: "https://github.com/mintguesss/Folio-manager",
       demo: "https://folio-manager-roan.vercel.app/",
     },
+    screenshots: [
+      { src: "/personal_web/builds/folio-manager/dashboard.png", caption: "首頁：股票、記帳、出國、分帳、行程" },
+      { src: "/personal_web/builds/folio-manager/stocks.png", caption: "股票記帳：持股損益與走勢（金額已模糊）" },
+      { src: "/personal_web/builds/folio-manager/spending.png", caption: "出國花費統計：花在哪、每天花多少（金額已模糊）" },
+      { src: "/personal_web/builds/folio-manager/mobile.png", caption: "手機版" },
+    ],
     highlights: [
       { title: "FIFO 成本計算", desc: "台美股都以 FIFO 逐筆配對買賣，已實現、未實現損益分開算。", detail: "用 FIFO 把每筆賣出對應到先買進的部位，正確算出該次賣出的成本與已實現損益，剩下的部位再計未實現損益。", color: "#2E6E93" },
       { title: "多幣別", desc: "美股的已實現與未實現損益，全程依交易當時的歷史匯率換算台幣。", detail: "美股的已實現與未實現損益，都依「交易當時」的歷史匯率換算台幣，而不是用現在的匯率回推，報酬率才反映真實成本。", color: "#7048e8" },
