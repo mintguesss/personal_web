@@ -9,12 +9,12 @@ export const buildsDetail = {
     ],
     links: { github: "https://github.com/mintguesss/NightMarket", demo: "" },
     screenshots: [
-      { src: "/personal_web/builds/nightmarket/ai.png", caption: "AI 選股與驗證" },
-      { src: "/personal_web/builds/nightmarket/multi.png", caption: "多圖同框" },
-      { src: "/personal_web/builds/nightmarket/backtest.png", caption: "策略回測" },
-      { src: "/personal_web/builds/nightmarket/heatmap.png", caption: "市場熱力圖" },
-      { src: "/personal_web/builds/nightmarket/mobile.jpg", caption: "手機版" },
-      { src: "/personal_web/builds/nightmarket/mobile-multi.jpg", caption: "手機多圖" },
+      { src: "/personal_web/builds/nightmarket/ai.webp", caption: "AI 選股與驗證" },
+      { src: "/personal_web/builds/nightmarket/multi.webp", caption: "多圖同框" },
+      { src: "/personal_web/builds/nightmarket/backtest.webp", caption: "策略回測" },
+      { src: "/personal_web/builds/nightmarket/heatmap.webp", caption: "市場熱力圖" },
+      { src: "/personal_web/builds/nightmarket/mobile.webp", caption: "手機版" },
+      { src: "/personal_web/builds/nightmarket/mobile-multi.webp", caption: "手機多圖" },
     ],
     highlights: [
       { title: "零相依執行", desc: "不需 pip install、不需 API key，直接用 python server.py 啟動", detail: "後端只使用標準函式庫，前端是純 HTML 與 JavaScript。README 列出的執行環境包含 Windows、Linux、樹莓派與 Android (Termux)。", color: "#2E6E93" },
@@ -130,9 +130,9 @@ export const buildsDetail = {
       demo: "",
     },
     screenshots: [
-      { src: "/personal_web/builds/nobook/home.png", caption: "首頁：上傳錄音檔或現場錄音" },
-      { src: "/personal_web/builds/nobook/notes.png", caption: "課後筆記（精簡版）" },
-      { src: "/personal_web/builds/nobook/transcript.png", caption: "逐字稿" },
+      { src: "/personal_web/builds/nobook/home.webp", caption: "首頁：上傳錄音檔或現場錄音" },
+      { src: "/personal_web/builds/nobook/notes.webp", caption: "課後筆記（精簡版）" },
+      { src: "/personal_web/builds/nobook/transcript.webp", caption: "逐字稿" },
     ],
     highlights: [
       { title: "約 1 秒出字", desc: "說完一句，逐字稿中位數 0.88 秒出現（P95 1.66 秒）", detail: "三小時連續運轉實測：1701 段、RTF 平均 0.236、端到端延遲中位數 0.88 秒，記憶體穩態下幾乎不成長。", color: "#2E6E93" },
@@ -210,11 +210,11 @@ export const buildsDetail = {
       demo: "https://github.com/mintguesss/ClaudeQuota/releases/latest",
     },
     screenshots: [
-      { src: "/personal_web/builds/claude-quota/working.png", caption: "工作中：點一下青蛙，泡泡會說是哪個對話在跑" },
-      { src: "/personal_web/builds/claude-quota/waiting.png", caption: "在等你允許：頭上跳出驚嘆號" },
-      { src: "/personal_web/builds/claude-quota/done.png", caption: "做完了：開心冒星星" },
-      { src: "/personal_web/builds/claude-quota/error.png", caption: "出錯了：頭上一朵烏雲" },
-      { src: "/personal_web/builds/claude-quota/sleep.png", caption: "沒事的時候就睡覺" },
+      { src: "/personal_web/builds/claude-quota/working.webp", caption: "工作中：點一下青蛙，泡泡會說是哪個對話在跑" },
+      { src: "/personal_web/builds/claude-quota/waiting.webp", caption: "在等你允許：頭上跳出驚嘆號" },
+      { src: "/personal_web/builds/claude-quota/done.webp", caption: "做完了：開心冒星星" },
+      { src: "/personal_web/builds/claude-quota/error.webp", caption: "出錯了：頭上一朵烏雲" },
+      { src: "/personal_web/builds/claude-quota/sleep.webp", caption: "沒事的時候就睡覺" },
     ],
     highlights: [
       { title: "只用官方數字", desc: "讀官方用量端點，失敗改讀桌面版本機快取", detail: "約每 2 分鐘向官方用量端點取一次；取不到時改讀 Claude 桌面版的本機快取；兩者都沒有就明確顯示讀不到，不自己估算。", color: "#2E6E93" },
@@ -281,8 +281,8 @@ export const buildsDetail = {
       demo: "",
     },
     screenshots: [
-      { src: "/personal_web/builds/clean-contributors/before.png", caption: "清理前：Contributors 裡有 Claude" },
-      { src: "/personal_web/builds/clean-contributors/after.png", caption: "清理後：只剩自己" },
+      { src: "/personal_web/builds/clean-contributors/before.webp", caption: "清理前：Contributors 裡有 Claude" },
+      { src: "/personal_web/builds/clean-contributors/after.webp", caption: "清理後：只剩自己" },
     ],
     highlights: [
       { title: "三個 Skill 分工", desc: "診斷 → 清理歷史 → 刷新快取", detail: "check-contributors 唯讀診斷；strip-coauthors 改寫歷史移除 Co-authored-by；refresh-contributors-cache 強制 GitHub 重算名單。", color: "#2E6E93" },
@@ -413,10 +413,10 @@ export const buildsDetail = {
       demo: "https://folio-manager-roan.vercel.app/",
     },
     screenshots: [
-      { src: "/personal_web/builds/folio-manager/dashboard.png", caption: "首頁：股票、記帳、出國、分帳、行程" },
-      { src: "/personal_web/builds/folio-manager/stocks.png", caption: "股票記帳：持股損益與走勢（示範數字）" },
-      { src: "/personal_web/builds/folio-manager/spending.png", caption: "出國花費統計：花在哪、每天花多少（示範數字）" },
-      { src: "/personal_web/builds/folio-manager/mobile.png", caption: "手機版" },
+      { src: "/personal_web/builds/folio-manager/dashboard.webp", caption: "首頁：股票、記帳、出國、分帳、行程" },
+      { src: "/personal_web/builds/folio-manager/stocks.webp", caption: "股票記帳：持股損益與走勢（示範數字）" },
+      { src: "/personal_web/builds/folio-manager/spending.webp", caption: "出國花費統計：花在哪、每天花多少（示範數字）" },
+      { src: "/personal_web/builds/folio-manager/mobile.webp", caption: "手機版" },
     ],
     highlights: [
       { title: "FIFO 成本計算", desc: "台美股都以 FIFO 逐筆配對買賣，已實現、未實現損益分開算。", detail: "用 FIFO 把每筆賣出對應到先買進的部位，正確算出該次賣出的成本與已實現損益，剩下的部位再計未實現損益。", color: "#2E6E93" },
@@ -485,9 +485,9 @@ export const buildsDetail = {
       demo: "https://prompt-miser.vercel.app",
     },
     screenshots: [
-      { src: "/personal_web/builds/prompt-miser/analysis.png", caption: "即時分析：各模型成本對比" },
-      { src: "/personal_web/builds/prompt-miser/auto.png", caption: "自動送出（瀏覽器擴充功能）" },
-      { src: "/personal_web/builds/prompt-miser/mobile.png", caption: "手機版" },
+      { src: "/personal_web/builds/prompt-miser/analysis.webp", caption: "即時分析：各模型成本對比" },
+      { src: "/personal_web/builds/prompt-miser/auto.webp", caption: "自動送出（瀏覽器擴充功能）" },
+      { src: "/personal_web/builds/prompt-miser/mobile.webp", caption: "手機版" },
     ],
     highlights: [
       { title: "即時成本試算", desc: "貼上 prompt 後即時顯示 token 數與各模型的預估費用，輸入變動時同步更新。", detail: "token 計算完全在瀏覽器端以 js-tiktoken 執行，不呼叫任何付費 API，因此能即時反應，也不會因為反覆試算而產生費用。", color: "#2E6E93" },

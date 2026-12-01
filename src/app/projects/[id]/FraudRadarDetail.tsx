@@ -52,7 +52,7 @@ function FeatureImg({ src, label, onClick }: { src: string; label: string; onCli
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
     >
-      <img src={src} alt={label} onError={() => setFailed(true)}
+      <img src={src} alt={label} loading="lazy" decoding="async" onError={() => setFailed(true)}
         style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block', transition: 'transform 0.3s ease', transform: hovered ? 'scale(1.03)' : 'scale(1)' }}
       />
       <div style={{

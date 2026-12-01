@@ -76,7 +76,7 @@ export default function SkillsAwardsPage() {
             onMouseLeave={() => setImgHovered(false)}
           >
             {a.image
-              ? <img src={a.image} alt={a.title} style={{ width: '100%', height: '100%', objectFit: 'cover', transition: 'transform 0.3s ease', transform: imgHovered ? 'scale(1.04)' : 'scale(1)' }} />
+              ? <img src={a.image} alt={a.title} loading="lazy" decoding="async" style={{ width: '100%', height: '100%', objectFit: 'cover', transition: 'transform 0.3s ease', transform: imgHovered ? 'scale(1.04)' : 'scale(1)' }} />
               : <div style={{ width: '100%', height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center' }}><span style={{ fontFamily: 'var(--font-display)', fontSize: '3rem', fontWeight: 300, color: 'var(--border-2)' }}>✦</span></div>
             }
             {clickable && (

@@ -50,6 +50,7 @@ function ProjectCard({ p }: { p: typeof siteData.projects[number] }) {
         }}>
           {(p as any).image ? (
             <img
+              loading="lazy" decoding="async"
               src={(p as any).image}
               alt={p.title}
               style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block', transition: 'transform 0.3s ease', transform: hovered ? 'scale(1.04)' : 'scale(1)' }}

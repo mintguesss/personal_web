@@ -17,6 +17,9 @@ export default function ShotCarousel({ shots, title }: { shots: Shot[]; title: s
   const [big, setBig] = useState(false)
   const [still, setStill] = useState(false)
   const [wide, setWide] = useState<Record<number, boolean>>({})
+  // Only the slides shown so far and the next one get a src, so a page doesn't pull every screenshot at once.
+  const [reach, setReach] = useState(1)
+  useEffect(() => setReach(r => Math.max(r, cur + 1)), [cur])
   const left = useRef({ cur: 0, ms: DUR })
   const x0 = useRef<number | null>(null)
   const frame = useRef<HTMLDivElement>(null)
@@ -91,10 +94,10 @@ export default function ShotCarousel({ shots, title }: { shots: Shot[]; title: s
         {shots.map((s, i) => (
           <img
             key={s.src}
-            src={s.src}
+            src={i <= reach ? s.src : undefined}
             alt={s.caption || title}
             draggable={false}
-            loading={i < 2 ? 'eager' : 'lazy'}
+            decoding="async"
             className={`shots-slide${i === cur ? ' on' : ''}${wide[i] ? ' wide' : ''}`}
             onLoad={e => fit(i, e.currentTarget)}
           />

@@ -87,6 +87,7 @@ export default function Home() {
           }}>
             <div style={{ ...fadeLeft(0), position: 'relative', width: mobile ? '55%' : '55%', borderRadius: '4px', overflow: 'hidden', aspectRatio: '3/4' }}>
               <img
+                fetchPriority="high" decoding="async"
                 src={siteData.photo}
                 alt={siteData.name}
                 style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center top' }}

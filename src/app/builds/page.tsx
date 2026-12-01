@@ -46,6 +46,7 @@ function BuildCard({ b, mobile, idx }: { b: typeof siteData.builds[number]; mobi
         <div style={{ width: '100%', height: mobile ? undefined : '100%', aspectRatio: mobile ? '16/9' : undefined, overflow: 'hidden', background: 'var(--bg-2)', position: 'relative' }}>
           {b.image ? (
             <img
+              loading="lazy" decoding="async"
               src={b.image}
               alt={b.title}
               style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block', transition: 'transform 0.3s ease', transform: hovered ? 'scale(1.04)' : 'scale(1)' }}

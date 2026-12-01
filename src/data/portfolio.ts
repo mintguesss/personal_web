@@ -7,7 +7,7 @@ export const siteData = {
   phone: "0939-160-311",
   location: "基隆市安樂區",
 
-  photo: '/personal_web/1.jpg',
+  photo: '/personal_web/1.webp',
 
   taglines: [
     'ML & CV Researcher',
@@ -80,7 +80,7 @@ export const siteData = {
       tags: ["LLM Agent", "Next.js", "TypeScript", "Supabase", "Claude API", "評測 / Eval"],
       description: "畢業審查、選課建議、情境試算與修業問答的 Agent。學分由確定性引擎計算，模型只負責理解使用者意圖；規定沒寫清楚的地方不硬算，改列為待確認事項並告訴你該問哪個單位。每個結論都能回查到規定原文。",
       highlights: ["算學分的那層完全不呼叫模型，CI 檢查相依關係強制隔離", "每條結論附原文引句，對不上就降級為待確認", "35 案 golden set 錯答 0；真實成績單 10/10（單次 LLM 僅 9/20）", "提示注入攔截率 100%、誤攔率 0%"],
-      image: "/personal_web/projects/aidit/home.png",
+      image: "/personal_web/projects/aidit/home.webp",
       link: "https://aidit-weld.vercel.app",
     },
     {
@@ -92,7 +92,7 @@ export const siteData = {
       tags: ["生成式 AI", "Groq API", "Python Flask", "Supabase", "HTML / CSS / JS", "3D / STL"],
       description: "結合生成式 AI 與心理學理論的智慧任務輔助系統。它會分析使用者的拖延原因與心理防衛機制，把龐大任務粉碎成可立即執行的最小步驟，並以可組裝、可 3D 列印的模型收藏做為遊戲化獎勵。",
       highlights: ["AI 分析拖延原因與心理防衛機制", "大型任務粉碎成低認知負荷的每日步驟", "完成任務解鎖可組裝的 3D 模型零件", "支援 STL 匯出做實體 3D 列印"],
-      image: "/personal_web/projects/task-crusher/cover.jpg",
+      image: "/personal_web/projects/task-crusher/cover.webp",
       link: "https://taica-llm.onrender.com/",
     },
     {
@@ -104,7 +104,7 @@ export const siteData = {
       tags: ["BERT", "PaddleOCR", "Python Flask", "React", "React Native", "Firebase"],
       description: "結合 AI、NLP、OCR 與爬蟲技術，開發多模態詐騙辨識平台。可處理文字、網址、圖片、檔案等輸入，輸出詐騙相似度百分比、關鍵字分析與情緒操控指標，並附帶沉浸式防詐教育小遊戲。",
       highlights: ["BERT 詐騙相似度辨識", "PaddleOCR 影像文字辨識", "Gemini 模型自動萃取關鍵字與詐騙類型", "育秀盃創意獎佳作 / 第 42 屆專題發表優秀組別"],
-      image: '/personal_web/projects/fraud-radar/fraud-radar1.jpg',
+      image: '/personal_web/projects/fraud-radar/fraud-radar1.webp',
       link: "https://drive.google.com/drive/folders/1_G7nwt538wlxG21TaQK8OMSoWe3znhS9?usp=sharing",
     },
     {
@@ -116,7 +116,7 @@ export const siteData = {
       tags: ["BERT", "CLIP", "PaddleOCR", "TF-IDF", "NLP"],
       description: "結合 AI 整合技術以提升詐騙辨識精確度。針對現有 OCR 辨識不足問題，透過影像預處理（NLM降噪、Otsu閾值化）與 CLIP 語意篩選，改善 BERT 分類模型輸入品質，AUC-ROC 從 0.873 提升至 0.929。",
       highlights: ["AUC-ROC: 0.873 → 0.929", "NLM denoising + Otsu thresholding 預處理", "CLIP 零樣本語意篩選", "指導教授：廖建翔"],
-      image: '/personal_web/projects/nsc/nsc-research.jpg',
+      image: '/personal_web/projects/nsc/nsc-research.webp',
       link: "",
     },
     {
@@ -128,7 +128,7 @@ export const siteData = {
       tags: ["Machine Learning", "WAF", "XAI", "SHAP", "PyTAIL", "Incremental Learning", "Human-in-the-Loop", "TF-IDF", "Transformer"],
       description: "提出 AI 強化 WAF 框架，結合 TF-IDF / Transformer embedding 與 HTTP 行為特徵，使用 PyTAIL 實作 Human-in-the-Loop 增量學習，並以 XAI/SHAP 提供可解釋規則建議。",
       highlights: ["偵測 SQL Injection、XSS 等變形攻擊", "SHAP 可解釋特徵分析", "Human-in-the-Loop 增量訓練", "自動生成 WAF 規則建議"],
-      image: "/personal_web/projects/waf/waf-detection.jpg",
+      image: "/personal_web/projects/waf/waf-detection.webp",
       link: "",
     },
     {
@@ -140,7 +140,7 @@ export const siteData = {
       tags: ["PHP", "MySQL", "HTML/CSS", "JavaScript"],
       description: "解決學校缺乏統一請假系統問題，自動帶入課表、Email 通知教師、出席統計及助教帳號等完整功能。",
       highlights: ["自動帶入個人課表", "Email 自動通知機制", "教師 / 學生 / 助教多角色權限", "即時回報對話框"],
-      image: "/personal_web/projects/leave-system/leave-system.jpg",
+      image: "/personal_web/projects/leave-system/leave-system.webp",
       link: "",
     },
     {
@@ -152,7 +152,7 @@ export const siteData = {
       tags: ["Next.js", "React", "JavaScript", "Firebase"],
       description: "協助使用者從候選禮物清單透過轉盤決策，整合圖片、價格、購買連結，一鍵跳轉購買頁面。",
       highlights: ["React SPA 架構", "動態轉盤動畫", "購物清單篩選功能"],
-      image: "/personal_web/projects/gift/gift-roulette.jpg",
+      image: "/personal_web/projects/gift/gift-roulette.webp",
       link: "",
     },
   ],
@@ -166,7 +166,7 @@ export const siteData = {
       period: "2026",
       tags: ["Python", "JavaScript", "台股", "美股", "回測", "技術分析"],
       description: "在本機執行的台股與美股看盤終端機，包含即時報價、技術指標、策略回測、推播提醒與模擬下單。整個專案只用 Python 標準函式庫與原生前端，不需要安裝任何套件。",
-      image: "/personal_web/builds/nightmarket.png",
+      image: "/personal_web/builds/nightmarket.webp",
     },
     {
       id: "minglu-kneopi",
@@ -176,7 +176,7 @@ export const siteData = {
       period: "2026",
       tags: ["Python", "YOLOv8n", "Gemma 4", "LiteRT-LM", "whisper.cpp", "Kneron KL730"],
       description: "給視障者用的隨身視覺助理：手機拍照、錄音，傳給 Kneron KNEO Pi 開發板辨識，再由手機唸出結果。YOLOv8n、Whisper、Gemma 全部在 2GB 記憶體的板子上離線執行，影像和聲音不送到第三方雲端。",
-      image: "/personal_web/builds/minglu-kneopi.png",
+      image: "/personal_web/builds/minglu-kneopi.webp",
     },
     {
       id: "claude-quota",
@@ -185,7 +185,7 @@ export const siteData = {
       group: "桌面工具",
       period: "2026",
       tags: ["Python", "pystray", "Pillow", "GitHub Actions", "Windows"],
-      description: "Windows 系統匣小程式，隨時看到 Claude Pro / Max 的 5 小時與每週用量、以及什麼時候重置，不必在做到一半時才被「已達上限」嚇到。數字只取官方來源，拿不到就直說，不用猜的。",      image: "/personal_web/builds/claude-quota.png",
+      description: "Windows 系統匣小程式，隨時看到 Claude Pro / Max 的 5 小時與每週用量、以及什麼時候重置，不必在做到一半時才被「已達上限」嚇到。數字只取官方來源，拿不到就直說，不用猜的。",      image: "/personal_web/builds/claude-quota.webp",
     },
     {
       id: "nobook",
@@ -194,7 +194,7 @@ export const siteData = {
       group: "Applied ML",
       period: "2026",
       tags: ["Python", "FastAPI", "faster-whisper", "llama.cpp", "Qwen3", "Tailscale", "PWA"],
-      description: "上課要邊聽邊手寫筆記、下課就得交，所以做了這個：手機錄音，自己的筆電 GPU 即時轉逐字稿、整理段落，隨時產出一份能直接照抄的筆記。全部在本地跑，錄音不離開自己的機器。",      image: "/personal_web/builds/nobook.png",
+      description: "上課要邊聽邊手寫筆記、下課就得交，所以做了這個：手機錄音，自己的筆電 GPU 即時轉逐字稿、整理段落，隨時產出一份能直接照抄的筆記。全部在本地跑，錄音不離開自己的機器。",      image: "/personal_web/builds/nobook.webp",
     },
     {
       id: "clean-contributors",
@@ -203,7 +203,7 @@ export const siteData = {
       group: "開發者工具",
       period: "2026",
       tags: ["Claude Code Plugin", "Shell", "PowerShell", "GitHub API", "git-filter-repo"],
-      description: "把 Claude（或任何不想要的帳號）從 GitHub repo 的 Contributors 名單移除。先診斷原因，再視情況清掉 commit 裡的 Co-authored-by，最後強制 GitHub 重新計算快取。",      image: "/personal_web/builds/clean-contributors.png",
+      description: "把 Claude（或任何不想要的帳號）從 GitHub repo 的 Contributors 名單移除。先診斷原因，再視情況清掉 commit 裡的 Co-authored-by，最後強制 GitHub 重新計算快取。",      image: "/personal_web/builds/clean-contributors.webp",
     },
     {
       id: "personal-assistant",
@@ -212,7 +212,7 @@ export const siteData = {
       group: "Applied ML",
       period: "2026",
       tags: ["Python", "OpenCV", "MediaPipe", "YOLOv11", "ViT", "Computer Vision"],
-      description: "用電腦鏡頭幫你顧健康的小幫手：會提醒你坐正、起來休息、記得喝水，還能記錄你一天的情緒變化。打開後在背景默默執行，需要的時候才跳出提醒。",      image: "/personal_web/builds/personal-assistant.jpg",
+      description: "用電腦鏡頭幫你顧健康的小幫手：會提醒你坐正、起來休息、記得喝水，還能記錄你一天的情緒變化。打開後在背景默默執行，需要的時候才跳出提醒。",      image: "/personal_web/builds/personal-assistant.webp",
     },
     {
       id: "folio-manager",
@@ -221,7 +221,7 @@ export const siteData = {
       group: "Full-stack / 後端",
       period: "2026",
       tags: ["Next.js", "TypeScript", "Supabase", "Tailwind", "Recharts", "Vercel"],
-      description: "管理投資和記帳的 app。可以追蹤台股、美股的損益，記錄日常開銷、出國花費和朋友間的分帳，幫你把錢的流向看得清清楚楚。",      image: "/personal_web/builds/folio-manager.jpg",
+      description: "管理投資和記帳的 app。可以追蹤台股、美股的損益，記錄日常開銷、出國花費和朋友間的分帳，幫你把錢的流向看得清清楚楚。",      image: "/personal_web/builds/folio-manager.webp",
     },
     {
       id: "prompt-miser",
@@ -230,7 +230,7 @@ export const siteData = {
       group: "Full-stack",
       period: "2026",
       tags: ["Vue 3", "TypeScript", "FastAPI", "Tailwind", "tiktoken", "Vercel"],
-      description: "貼上一段 prompt，即可看到它在各模型的預估花費、可壓縮的空間與能省下的成本。工具會一併比較多個模型的價格，將冗詞與重複指令壓縮為精簡版，並依任務類型提供省錢建議。",      image: "/personal_web/builds/prompt-miser.jpg",
+      description: "貼上一段 prompt，即可看到它在各模型的預估花費、可壓縮的空間與能省下的成本。工具會一併比較多個模型的價格，將冗詞與重複指令壓縮為精簡版，並依任務類型提供省錢建議。",      image: "/personal_web/builds/prompt-miser.webp",
     },
   ],
 
@@ -245,14 +245,14 @@ export const siteData = {
   },
 
   certifications: [
-    { name: 'AWS Academy Cloud Architecting', issuer: 'AWS', date: '2024.05', image: '/personal_web/skills/AWS.png', objectPosition: '10% 80%' },
-    { name: 'AI 微學程', issuer: '輔仁大學', date: '2025', image: '/personal_web/skills/AI微學程.png', objectPosition: '10% 6%' },
-    { name: '雲端服務趨勢學程', issuer: '輔仁大學', date: '已結束', image: '/personal_web/skills/雲端學程.png', objectPosition: '10% 4%' },
+    { name: 'AWS Academy Cloud Architecting', issuer: 'AWS', date: '2024.05', image: '/personal_web/skills/AWS.webp', objectPosition: '10% 80%' },
+    { name: 'AI 微學程', issuer: '輔仁大學', date: '2025', image: '/personal_web/skills/AI微學程.webp', objectPosition: '10% 6%' },
+    { name: '雲端服務趨勢學程', issuer: '輔仁大學', date: '已結束', image: '/personal_web/skills/雲端學程.webp', objectPosition: '10% 4%' },
   ],
 
   languages: [
     { name: 'Mandarin', level: 'Native' },
-    { name: 'English',  level: 'TOEIC 810', scoreImage: '/personal_web/skills/toeic.jpg' },
+    { name: 'English',  level: 'TOEIC 810', scoreImage: '/personal_web/skills/toeic.webp' },
   ],
 
   interests: [
@@ -269,11 +269,11 @@ export const siteData = {
   ],
 
   awards: [
-    { year: '2025', title: '第 22 屆育秀盃創意獎佳作',        org: '育秀盃',             category: 'competition', image: '/personal_web/awards/育秀杯.jpg',      link: '' },
-    { year: '2025', title: '專題發表優秀組別（第 42 屆）',     org: '輔仁大學資訊管理系', category: 'competition', image: '/personal_web/awards/專題發表.jpg',   link: '' },
-    { year: '2025', title: '113 學年度第 2 學期書卷獎',        org: '輔仁大學',           category: 'school',      image: '/personal_web/awards/書卷獎.png',      link: '' },
-    { year: '2025', title: '管理學院學術獎章1',                org: '輔仁大學',           category: 'school',      image: '/personal_web/awards/獎章1.jpg',       link: '' },
-    { year: '2025', title: '管理學院學術獎章2',                org: '輔仁大學',           category: 'school',      image: '/personal_web/awards/獎章2.jpg',       link: '' },
+    { year: '2025', title: '第 22 屆育秀盃創意獎佳作',        org: '育秀盃',             category: 'competition', image: '/personal_web/awards/育秀杯.webp',      link: '' },
+    { year: '2025', title: '專題發表優秀組別（第 42 屆）',     org: '輔仁大學資訊管理系', category: 'competition', image: '/personal_web/awards/專題發表.webp',   link: '' },
+    { year: '2025', title: '113 學年度第 2 學期書卷獎',        org: '輔仁大學',           category: 'school',      image: '/personal_web/awards/書卷獎.webp',      link: '' },
+    { year: '2025', title: '管理學院學術獎章1',                org: '輔仁大學',           category: 'school',      image: '/personal_web/awards/獎章1.webp',       link: '' },
+    { year: '2025', title: '管理學院學術獎章2',                org: '輔仁大學',           category: 'school',      image: '/personal_web/awards/獎章2.webp',       link: '' },
     { year: '2025', title: '班級代表',                         org: '輔仁大學資訊管理系', category: 'school',      image: '',                                     link: '' },
     { year: '2023', title: '班級代表',                         org: '輔仁大學資訊管理系', category: 'school',      image: '',                                     link: '' },
   ] as const,

@@ -134,7 +134,7 @@ export default function SkillsPage() {
               >
                 <div style={{ width: '100%', height: mobile ? '120px' : '160px', background: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden', borderBottom: '1px solid var(--border)' }}>
                   {c.image
-                    ? <img src={c.image} alt={c.name} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: c.objectPosition ?? 'center' }} />
+                    ? <img src={c.image} alt={c.name} loading="lazy" decoding="async" style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: c.objectPosition ?? 'center' }} />
                     : <span style={{ fontFamily: 'var(--font-display)', fontSize: '2.5rem', fontWeight: 300, color: '#ccc' }}>✦</span>
                   }
                 </div>
