@@ -10,8 +10,8 @@ export const siteData = {
   photo: '/personal_web/1.webp',
 
   taglines: [
-    'ML & CV Researcher',
-    'Full-Stack Developer',
+    'Edge AI & Computer Vision',
+    'AI Agent & Full-Stack Developer',
     'M.S. Student @ NCU',
   ],
 

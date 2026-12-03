@@ -13,7 +13,7 @@ export const viewport = {
 
 export const metadata: Metadata = {
   title: { default: `${siteData.nameEn} | Portfolio`, template: `%s | ${siteData.nameEn}` },
-  description: `${siteData.institution} ${siteData.title}，專注於 NLP、詐騙偵測與全端開發。`,
+  description: `${siteData.institution} ${siteData.title}，專注於邊緣 AI、電腦視覺、AI Agent 與全端開發。`,
   metadataBase: new URL('https://mintguesss.github.io'),
   // Preview card for LinkedIn, Threads, Facebook, Slack and the like.
   openGraph: {
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     url: '/personal_web/',
     siteName: `${siteData.name} ${siteData.nameEn}`,
     title: `${siteData.name} ${siteData.nameEn} | Portfolio`,
-    description: `${siteData.institution} ${siteData.title}，專注於 NLP、詐騙偵測與全端開發。`,
+    description: `${siteData.institution} ${siteData.title}，專注於邊緣 AI、電腦視覺、AI Agent 與全端開發。`,
     images: [{ url: '/personal_web/og.png', width: 1200, height: 630, alt: `${siteData.name} ${siteData.nameEn}` }],
   },
   twitter: { card: 'summary_large_image', images: ['/personal_web/og.png'] },
