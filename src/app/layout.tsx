@@ -23,9 +23,9 @@ export const metadata: Metadata = {
     siteName: `${siteData.name} ${siteData.nameEn}`,
     title: `${siteData.name} ${siteData.nameEn} | Portfolio`,
     description: `${siteData.institution} ${siteData.title}，專注於邊緣 AI、電腦視覺、AI Agent 與全端開發。`,
-    images: [{ url: '/personal_web/og.png?v=2', width: 1200, height: 630, alt: `${siteData.name} ${siteData.nameEn}` }],
+    images: [{ url: '/personal_web/og.png?v=3', width: 1200, height: 630, alt: `${siteData.name} ${siteData.nameEn}` }],
   },
-  twitter: { card: 'summary_large_image', images: ['/personal_web/og.png?v=2'] },
+  twitter: { card: 'summary_large_image', images: ['/personal_web/og.png?v=3'] },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
