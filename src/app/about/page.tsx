@@ -75,7 +75,7 @@ export default function AboutPage() {
                 ['Email', siteData.email],
                 ['電話', siteData.phone],
                 ['位置', siteData.location],
-              ] as [string, string][]).map(([label, value]) => (
+              ] as [string, string][]).filter(([, value]) => value).map(([label, value]) => (
                 <div key={label} style={{ borderTop: '1px solid var(--border)', padding: '0.9rem 0' }}>
                   <p style={{ fontFamily: 'var(--font-mono)', fontSize: '0.62rem', letterSpacing: '0.15em', color: 'var(--muted)', textTransform: 'uppercase', marginBottom: '0.3rem' }}>{label}</p>
                   {label === 'Email'

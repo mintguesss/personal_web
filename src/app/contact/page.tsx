@@ -59,7 +59,7 @@ export default function ContactPage() {
                 ['電話', siteData.phone],
                 ['位置', siteData.location],
                 ['學校', siteData.institution],
-              ].map(([label, value]) => (
+              ].filter(([, value]) => value).map(([label, value]) => (
                 <div key={label} style={{ display: 'grid', gridTemplateColumns: '80px 1fr', gap: '1.5rem', padding: '1rem 0', borderTop: '1px solid var(--border)', alignItems: 'center' }}>
                   <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.65rem', letterSpacing: '0.12em', color: 'var(--muted)', textTransform: 'uppercase' }}>{label}</span>
                   <span style={{ fontSize: '0.95rem', color: 'var(--text)' }}>{value}</span>

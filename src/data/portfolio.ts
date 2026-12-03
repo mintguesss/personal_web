@@ -4,7 +4,7 @@ export const siteData = {
   title: "資訊管理研究所 碩一",
   institution: "國立中央大學",
   email: "a03111006@gmail.com",
-  phone: "0939-160-311",
+  phone: "", // left empty: not shown on the public site
   location: "基隆市安樂區",
 
   photo: '/personal_web/1.webp',
