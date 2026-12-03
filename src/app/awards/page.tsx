@@ -85,9 +85,9 @@ export default function SkillsAwardsPage() {
               </div>
             )}
           </div>
-          <div style={{ padding: '1.1rem 1.25rem', position: 'relative' }}>
+          <div style={{ padding: '0.85rem 1rem', position: 'relative' }}>
             {clickable && <div style={{ position: 'absolute', top: '1rem', right: '1rem', opacity: 0.35 }}>{a.link ? <ExternalIcon /> : <ZoomIcon />}</div>}
-            <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.08rem', fontWeight: 400, lineHeight: 1.4, color: 'var(--text)', marginBottom: '0.5rem', paddingRight: '1.5rem' }}>{a.title}</h3>
+            <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '0.98rem', fontWeight: 400, lineHeight: 1.45, color: 'var(--text)', marginBottom: '0.4rem', paddingRight: '1.5rem' }}>{a.title}</h3>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
               <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--muted)' }}>{a.org}</span>
               <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--accent)' }}>{a.year}</span>
@@ -118,7 +118,7 @@ export default function SkillsAwardsPage() {
           {/* Competitions */}
           <div style={{ padding: '2rem 0', borderBottom: '1px solid var(--border)' }}>
             <R><p style={{ ...MONO, fontSize: '0.78rem', marginBottom: '1.25rem' }}>Competitions</p></R>
-            <div style={{ display: 'grid', gridTemplateColumns: mobile ? '1fr' : 'repeat(2,1fr)', gap: mobile ? '2rem' : '6rem' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: mobile ? '1fr' : 'repeat(auto-fill,minmax(230px,1fr))', gap: mobile ? '1.25rem' : '1.25rem' }}>
               {competition.map((a, i) => (
                 <AwardCard key={`${a.year}-${a.title}`} a={a} delay={80 + i * 100} />
               ))}
@@ -126,16 +126,16 @@ export default function SkillsAwardsPage() {
           </div>
 
           {/* 在校榮譽 */}
-          <div style={{ padding: '2.5rem 0' }}>
+          <div style={{ padding: '2rem 0' }}>
             <R><p style={{ ...MONO, fontSize: '0.78rem', marginBottom: '1.25rem' }}>在校榮譽</p></R>
-            <div style={{ display: 'grid', gridTemplateColumns: mobile ? '1fr' : '1fr 1fr', gap: '1rem 5rem' }}>
+            <div style={{ display: 'grid', gridTemplateColumns: mobile ? '1fr' : '1fr 1fr', gap: '0.25rem 2rem' }}>
               {school.map((a, i) => {
                 const clickable = !!(a.image || a.link)
                 return (
                   <R key={`${a.year}-${a.title}`} delay={60 + i * 50}>
                     <div
                       onClick={() => a.image ? setModalImg(a.image) : undefined}
-                      style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start', padding: '0.9rem 0.75rem', border: '1px solid var(--bg)', borderRadius: '6px', background: 'var(--bg)', cursor: clickable ? 'pointer' : 'default', transition: 'transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease', position: 'relative' }}
+                      style={{ display: 'flex', gap: '0.75rem', alignItems: 'flex-start', padding: '0.65rem 0.75rem', border: '1px solid var(--bg)', borderRadius: '6px', background: 'var(--bg)', cursor: clickable ? 'pointer' : 'default', transition: 'transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease', position: 'relative' }}
                       onMouseEnter={e => { if (!clickable) return; const el = e.currentTarget as HTMLDivElement; el.style.borderColor = 'var(--accent)'; el.style.boxShadow = '0 8px 22px rgba(0,0,0,0.08)'; el.style.transform = 'translateY(-3px)' }}
                       onMouseLeave={e => { const el = e.currentTarget as HTMLDivElement; el.style.borderColor = 'var(--bg)'; el.style.boxShadow = 'none'; el.style.transform = 'translateY(0)' }}
                     >

@@ -124,7 +124,7 @@ export default function AiditDetail({ project, mobile }: { project: Project; mob
         <R delay={60}>
           <div style={{ display: 'flex', gap: '0.5rem', margin: '1.25rem 0 1.1rem', flexWrap: 'wrap' }}>
             <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.75rem', padding: '0.25em 0.9em', borderRadius: '99px', background: 'var(--accent-light)', color: 'var(--accent)', border: '1px solid rgba(59,91,219,0.2)' }}>LLM Agent</span>
-            <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.75rem', padding: '0.25em 0.9em', borderRadius: '99px', background: 'rgba(16,185,129,0.1)', color: '#059669', border: '1px solid rgba(16,185,129,0.25)' }}>獨立開發 · 已上線</span>
+            <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.75rem', padding: '0.25em 0.9em', borderRadius: '99px', background: 'rgba(16,185,129,0.1)', color: '#059669', border: '1px solid rgba(16,185,129,0.25)' }}>雙人團隊 · 已上線</span>
           </div>
         </R>
         <R delay={100}>
@@ -171,7 +171,7 @@ export default function AiditDetail({ project, mobile }: { project: Project; mob
         {/* 首頁截圖 */}
         <div style={sec}>
           <R>
-            <img src={`${IMG}/home.png`} alt="Aidit 審查結果首頁" style={{ width: '100%', borderRadius: '10px', border: '1px solid var(--border)', boxShadow: 'var(--shadow)', display: 'block' }} />
+            <img src={`${IMG}/home.webp`} alt="Aidit 審查結果首頁" style={{ width: '100%', borderRadius: '10px', border: '1px solid var(--border)', boxShadow: 'var(--shadow)', display: 'block' }} />
           </R>
         </div>
 

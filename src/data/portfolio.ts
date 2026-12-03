@@ -273,7 +273,7 @@ export const siteData = {
 
   awards: [
     { year: "2026", title: "AAIC 2026 Agentic AI 校園落地創新應用競賽 校園自主命題組 第二名", org: "教育部 NAPAI 計畫", category: "competition", image: "/personal_web/awards/AAIC.webp", link: "" },
-    { year: "2026", title: "2026 大專校院資訊應用服務創新競賽 開源 AI 組 決賽", org: "大專校院資訊應用服務創新競賽", category: "competition", image: "", link: "" },
+    { year: "2026", title: "2026 大專校院資訊應用服務創新競賽 開源 AI 組 決賽", org: "大專校院資訊應用服務創新競賽", category: "competition", image: "/personal_web/awards/InnoServe.webp", link: "" },
     { year: "2025", title: "第 22 屆育秀盃創意獎 數位應用類佳作", org: "育秀盃", category: "competition", image: "/personal_web/awards/育秀杯.webp", link: "" },
     { year: "2025", title: "專題發表優秀組別（第 42 屆）", org: "輔仁大學資訊管理系", category: "competition", image: "/personal_web/awards/專題發表.webp", link: "" },
     { year: "2025", title: "113 學年度第 2 學期書卷獎", org: "輔仁大學", category: "school", image: "/personal_web/awards/書卷獎.webp", link: "" },
