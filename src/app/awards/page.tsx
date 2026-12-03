@@ -2,7 +2,7 @@
 import { useState, useEffect, useRef } from 'react'
 import { siteData } from '@/data/portfolio'
 
-function R({ children, delay = 0 }: { children: React.ReactNode; delay?: number }) {
+function R({ children, delay = 0, fill = false }: { children: React.ReactNode; delay?: number; fill?: boolean }) {
   const [show, setShow] = useState(false)
   const ref = useRef<HTMLDivElement>(null)
   useEffect(() => {
@@ -17,7 +17,7 @@ function R({ children, delay = 0 }: { children: React.ReactNode; delay?: number 
       return () => obs.disconnect()
     }
   }, [delay])
-  return <div ref={ref} style={{ opacity: show ? 1 : 0, transform: show ? 'none' : 'translateY(20px)', transition: 'opacity 0.6s ease, transform 0.6s ease' }}>{children}</div>
+  return <div ref={ref} style={{ height: fill ? '100%' : undefined, opacity: show ? 1 : 0, transform: show ? 'none' : 'translateY(20px)', transition: 'opacity 0.6s ease, transform 0.6s ease' }}>{children}</div>
 }
 
 type Award = { year: string; title: string; org: string; category: string; image?: string; link?: string }
@@ -64,10 +64,10 @@ export default function SkillsAwardsPage() {
     const [imgHovered, setImgHovered] = useState(false)
     const clickable = !!(a.link || a.image)
     return (
-      <R delay={delay}>
+      <R delay={delay} fill>
         <div
           onClick={() => a.image && !a.link ? setModalImg(a.image) : undefined}
-          style={{ border: '1px solid var(--award1)', borderRadius: '15px', background: 'var(--bg)', overflow: 'hidden', cursor: clickable ? 'pointer' : 'default', transition: 'transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease' }}
+          style={{ height: '100%', display: 'flex', flexDirection: 'column', border: '1px solid var(--award1)', borderRadius: '15px', background: 'var(--bg)', overflow: 'hidden', cursor: clickable ? 'pointer' : 'default', transition: 'transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease' }}
           onMouseEnter={e => { if (!clickable) return; const el = e.currentTarget as HTMLDivElement; el.style.borderColor = 'var(--border3)'; el.style.boxShadow = '0 8px 22px rgba(0,0,0,0.08)'; el.style.transform = 'translateY(-3px)' }}
           onMouseLeave={e => { const el = e.currentTarget as HTMLDivElement; el.style.borderColor = 'var(--award1)'; el.style.boxShadow = 'none'; el.style.transform = 'translateY(0)' }}
         >
@@ -85,10 +85,10 @@ export default function SkillsAwardsPage() {
               </div>
             )}
           </div>
-          <div style={{ padding: '0.85rem 1rem', position: 'relative' }}>
+          <div style={{ padding: '0.85rem 1rem', position: 'relative', flex: 1, display: 'flex', flexDirection: 'column' }}>
             {clickable && <div style={{ position: 'absolute', top: '1rem', right: '1rem', opacity: 0.35 }}>{a.link ? <ExternalIcon /> : <ZoomIcon />}</div>}
             <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '0.98rem', fontWeight: 400, lineHeight: 1.45, color: 'var(--text)', marginBottom: '0.4rem', paddingRight: '1.5rem' }}>{a.title}</h3>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap', marginTop: 'auto' }}>
               <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--muted)' }}>{a.org}</span>
               <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--accent)' }}>{a.year}</span>
             </div>
