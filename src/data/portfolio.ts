@@ -79,7 +79,7 @@ export const siteData = {
       type: "project" as const,
       tags: ["LLM Agent", "Next.js", "TypeScript", "Supabase", "Claude API", "評測 / Eval"],
       description: "畢業審查、選課建議、情境試算與修業問答的 Agent。學分由確定性引擎計算，模型只負責理解使用者意圖；規定沒寫清楚的地方不硬算，改列為待確認事項並告訴你該問哪個單位。每個結論都能回查到規定原文。",
-      highlights: ["算學分的那層完全不呼叫模型，CI 檢查相依關係強制隔離", "每條結論附原文引句，對不上就降級為待確認", "35 案 golden set 錯答 0；真實成績單 10/10（單次 LLM 僅 9/20）", "提示注入攔截率 100%、誤攔率 0%"],
+      highlights: ["AAIC 2026 Agentic AI 校園落地創新應用競賽 校園自主命題組第二名", "算學分的那層完全不呼叫模型，CI 檢查相依關係強制隔離", "每條結論附原文引句，對不上就降級為待確認", "35 案 golden set 錯答 0；真實成績單 10/10（單次 LLM 僅 9/20）", "提示注入攔截率 100%、誤攔率 0%"],
       image: "/personal_web/projects/aidit/home.webp",
       link: "https://aidit-weld.vercel.app",
     },
@@ -272,7 +272,7 @@ export const siteData = {
   ],
 
   awards: [
-    { year: "2026", title: "AAIC 2026 Agentic AI 校園落地創新應用競賽 校園自主命題組 第二名", org: "教育部 NAPAI 計畫", category: "competition", image: "", link: "" },
+    { year: "2026", title: "AAIC 2026 Agentic AI 校園落地創新應用競賽 校園自主命題組 第二名", org: "教育部 NAPAI 計畫", category: "competition", image: "/personal_web/awards/AAIC.webp", link: "" },
     { year: "2026", title: "2026 大專校院資訊應用服務創新競賽 開源 AI 組 決賽", org: "大專校院資訊應用服務創新競賽", category: "competition", image: "", link: "" },
     { year: "2025", title: "第 22 屆育秀盃創意獎 數位應用類佳作", org: "育秀盃", category: "competition", image: "/personal_web/awards/育秀杯.webp", link: "" },
     { year: "2025", title: "專題發表優秀組別（第 42 屆）", org: "輔仁大學資訊管理系", category: "competition", image: "/personal_web/awards/專題發表.webp", link: "" },
