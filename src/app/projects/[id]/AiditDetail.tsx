@@ -133,6 +133,11 @@ export default function AiditDetail({ project, mobile }: { project: Project; mob
           </h1>
           <p style={{ fontFamily: 'var(--font-mono)', fontSize: '0.82rem', color: 'var(--muted)', marginBottom: '1.1rem' }}>{project.subtitle} · {project.period}</p>
         </R>
+        <R delay={125}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem', marginBottom: '0.85rem' }}>
+            <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.72rem', padding: '0.2em 0.8em', borderRadius: '99px', background: 'rgba(234,179,8,0.1)', color: '#a16207', border: '1px solid rgba(234,179,8,0.3)' }}>🏆 AAIC 2026 Agentic AI 校園落地創新應用競賽 校園自主命題組第二名</span>
+          </div>
+        </R>
         <R delay={150}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', flexWrap: 'wrap', gap: '1rem' }}>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem' }}>
