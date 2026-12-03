@@ -3,6 +3,8 @@ import { useState, useEffect, useRef } from 'react'
 import { siteData } from '@/data/portfolio'
 
 const EXP_ICONS: Record<string, string> = {
+  '國立中央大學 資管系施皇嘉教授實驗室': '🔬',
+  '國立中央大學 KNEO Pi 邊緣 AI 課程': '🧑‍🏫',
   '文城教育學院':   '📚',
   '金格食品':       '🏢',
   '圓圓堂純米麻糬': '🍡',

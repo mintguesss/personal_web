@@ -15,12 +15,12 @@ export const siteData = {
     'M.S. Student @ NCU',
   ],
 
-  homeSkills: ['React', 'Next.js', 'Python', 'OCR', 'YOLO', 'BERT', 'NLP'],
+  homeSkills: ["Python", "PyTorch", "YOLO", "Edge AI", "LLM Agent", "Next.js", "TypeScript"],
 
   bio: [
-    "輔仁大學資訊管理系畢業，2026 年起就讀國立中央大學資訊管理研究所",
-    "專注於機器學習、電腦視覺、NLP 與全端開發，熱衷於將技術應用於真實社會問題。目前進行國科會大專生研究計畫，研究以 AI 整合技術提升詐騙辨識精確度。",
-    "喜歡從頭打造系統、訓練模型、解決複雜問題，在開發過程中培養了快速調適與持續學習的習慣。",
+    "國立中央大學資訊管理研究所碩士生，大學畢業於輔仁大學資訊管理學系，目前在中央大學資管系施皇嘉教授實驗室擔任研究助理。",
+    "喜歡把 AI 做成真正能用的系統，從開發板上的邊緣 AI，到 AI Agent 與全端應用都有實作經驗：在 Kneron KL730 開發板上部署電腦視覺模型並擔任 KNEO Pi 課程助教；做了給視障者的隨身視覺助理「明路」（資服競賽決賽）與修業規劃 Agent「Aidit」（AAIC 2026 第二名）。",
+    "大學時以多模態詐騙偵測完成國科會大專生研究計畫，也持續維護 NightMarket 台美股看盤軟體等開源作品。正在尋找 2027 暑期實習（軟體工程、AI／機器學習、韌體／嵌入式、IT）。",
   ],
 
   links: {
@@ -39,7 +39,7 @@ export const siteData = {
       period: "2026 — 2028",
       badge: "推甄錄取 / 在學中",
       highlights: [
-        { label: "研究方向", items: ["電腦視覺", "機器學習應用", "情緒辨識"] },
+        { label: "研究方向", items: ["影像辨識", "電腦視覺", "邊緣 AI"] },
       ],
     },
     {
@@ -245,9 +245,12 @@ export const siteData = {
   },
 
   certifications: [
-    { name: 'AWS Academy Cloud Architecting', issuer: 'AWS', date: '2024.05', image: '/personal_web/skills/AWS.webp', objectPosition: '10% 80%' },
-    { name: 'AI 微學程', issuer: '輔仁大學', date: '2025', image: '/personal_web/skills/AI微學程.webp', objectPosition: '10% 6%' },
-    { name: '雲端服務趨勢學程', issuer: '輔仁大學', date: '已結束', image: '/personal_web/skills/雲端學程.webp', objectPosition: '10% 4%' },
+    { name: "TOEIC 多益測驗 810 分", issuer: "ETS", date: "2026.09", image: "/personal_web/skills/toeic.webp", objectPosition: "center" },
+    { name: "AWS Academy Cloud Architecting", issuer: "AWS", date: "2024.05", image: "/personal_web/skills/AWS.webp", objectPosition: "10% 80%" },
+    { name: "AI 微學程", issuer: "輔仁大學", date: "2025", image: "/personal_web/skills/AI微學程.webp", objectPosition: "10% 6%" },
+    { name: "雲端服務趨勢學程", issuer: "輔仁大學", date: "已結束", image: "/personal_web/skills/雲端學程.webp", objectPosition: "10% 4%" },
+    { name: "MTA 微軟專業應用國際認證", issuer: "微軟", date: "高中", image: "" },
+    { name: "GLAD 人工智能素養國際認證", issuer: "GLAD", date: "高中", image: "" },
   ],
 
   languages: [
@@ -269,13 +272,15 @@ export const siteData = {
   ],
 
   awards: [
-    { year: '2025', title: '第 22 屆育秀盃創意獎佳作',        org: '育秀盃',             category: 'competition', image: '/personal_web/awards/育秀杯.webp',      link: '' },
-    { year: '2025', title: '專題發表優秀組別（第 42 屆）',     org: '輔仁大學資訊管理系', category: 'competition', image: '/personal_web/awards/專題發表.webp',   link: '' },
-    { year: '2025', title: '113 學年度第 2 學期書卷獎',        org: '輔仁大學',           category: 'school',      image: '/personal_web/awards/書卷獎.webp',      link: '' },
-    { year: '2025', title: '管理學院學術獎章1',                org: '輔仁大學',           category: 'school',      image: '/personal_web/awards/獎章1.webp',       link: '' },
-    { year: '2025', title: '管理學院學術獎章2',                org: '輔仁大學',           category: 'school',      image: '/personal_web/awards/獎章2.webp',       link: '' },
-    { year: '2025', title: '班級代表',                         org: '輔仁大學資訊管理系', category: 'school',      image: '',                                     link: '' },
-    { year: '2023', title: '班級代表',                         org: '輔仁大學資訊管理系', category: 'school',      image: '',                                     link: '' },
+    { year: "2026", title: "AAIC 2026 Agentic AI 校園落地創新應用競賽 校園自主命題組 第二名", org: "教育部 NAPAI 計畫", category: "competition", image: "", link: "" },
+    { year: "2026", title: "2026 大專校院資訊應用服務創新競賽 開源 AI 組 決賽", org: "大專校院資訊應用服務創新競賽", category: "competition", image: "", link: "" },
+    { year: "2025", title: "第 22 屆育秀盃創意獎 數位應用類佳作", org: "育秀盃", category: "competition", image: "/personal_web/awards/育秀杯.webp", link: "" },
+    { year: "2025", title: "專題發表優秀組別（第 42 屆）", org: "輔仁大學資訊管理系", category: "competition", image: "/personal_web/awards/專題發表.webp", link: "" },
+    { year: "2025", title: "113 學年度第 2 學期書卷獎", org: "輔仁大學", category: "school", image: "/personal_web/awards/書卷獎.webp", link: "" },
+    { year: "2025", title: "管理學院學生學術獎章（國科會大專生計畫）", org: "輔仁大學管理學院", category: "school", image: "/personal_web/awards/獎章1.webp", link: "" },
+    { year: "2025", title: "管理學院學生學術獎章（育秀盃）", org: "輔仁大學管理學院", category: "school", image: "/personal_web/awards/獎章2.webp", link: "" },
+    { year: "2025", title: "班級代表", org: "輔仁大學資訊管理系", category: "school", image: "", link: "" },
+    { year: "2023", title: "班級代表", org: "輔仁大學資訊管理系", category: "school", image: "", link: "" },
   ] as const,
 
   contactLinks: [
@@ -286,9 +291,23 @@ export const siteData = {
   ],
 
   experience: [
-    { role: "解題老師",   company: "文城教育學院",   period: "2023.11 — 2024.06", desc: "負責國三數學及自然科目解題教學",  tags: ["教學", "數學", "自然"] },
-    { role: "暑期工讀",   company: "金格食品",       period: "2024.07 — 2024.09", desc: "拜訪客戶、店內事務協助",         tags: ["業務", "客戶服務"] },
-    { role: "後場人員",   company: "圓圓堂純米麻糬", period: "2024.01 — 2024.02", desc: "食材處理、產品製作與封裝出貨",   tags: ["生產", "食品"] },
-    { role: "時薪人員",   company: "達美樂披薩",     period: "2025.01 — 2025.09", desc: "內外場事務",                     tags: ["餐飲", "服務"] },
+    {
+      role: "研究助理",
+      company: "國立中央大學 資管系施皇嘉教授實驗室",
+      period: "2026.09 — 現在",
+      desc: "參與影像辨識與邊緣 AI 部署研究；開發「明路 MingLu」視障者隨身視覺助理，模型全在板上執行，進入資服競賽決賽",
+      tags: ["Edge AI", "電腦視覺", "研究"],
+    },
+    {
+      role: "教學助理",
+      company: "國立中央大學 KNEO Pi 邊緣 AI 課程",
+      period: "2026.09 — 現在",
+      desc: "資管系碩士在職專班 KNEO Pi（Kneron KL730 NPU）邊緣 AI 課程助教，設計課程教材與實作 Lab",
+      tags: ["Edge AI", "教學"],
+    },
+    { role: "解題老師", company: "文城教育學院", period: "2023.11 — 2024.06", desc: "負責國三數學及自然科目解題教學", tags: ["教學", "數學", "自然"] },
+    { role: "暑期工讀", company: "金格食品", period: "2024.07 — 2024.09", desc: "拜訪客戶、店內事務協助", tags: ["業務", "客戶服務"] },
+    { role: "後場人員", company: "圓圓堂純米麻糬", period: "2024.01 — 2024.02", desc: "食材處理、產品製作與封裝出貨", tags: ["生產", "食品"] },
+    { role: "時薪人員", company: "達美樂披薩", period: "2025.01 — 2025.09", desc: "內外場事務", tags: ["餐飲", "服務"] },
   ],
 } as const
